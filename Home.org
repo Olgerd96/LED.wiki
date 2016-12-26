@@ -1,7 +1,7 @@
 Welcome to the LED wiki!
 
 тут информация по LED освещению...
-RGB-W: 
+*** RGB-W: 
 - [[SK6812]]
-RGB:
+*** RGB:
 - [[WS2812]]
