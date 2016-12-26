@@ -1,0 +1,14 @@
+* Описание
+- RGB-W
+- 5 вольт
+- 144 LED/m = 43.2 Вт/м ; 60 LED/m = 18 Вт/м ; 30 LED/m = 9 Вт/м
+Меня эти диоды интересуют как RGB-W лента с управлением через [[https://github.com/Olgerd96/esp8266/wiki][ESP-8266]]
+ 
+* Видео
+- [[https://www.youtube.com/watch?v=fUf7s4LMu7c][RGBW/WWA управляемые светодиоды SK6812]] с канала [[https://www.youtube.com/channel/UChButpZaL5kUUl_zTyIDFkQ][Электроника в объективе]]
+
+* Даташит
+[[https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf]]
+
+* Купить
+[[https://www.aliexpress.com/item/1m-4m-5m-SK6812-similar-ws2812b-RGBW-4-in-1-30-60-144-leds-pixles-m/32664925043.html][Best Price 1m 2m 5m Addressable SK6812 RGBW led strip WWA Waterproof 30/60/144 leds/pixles/m 5V similar WS2812B]]
