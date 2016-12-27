@@ -11,4 +11,5 @@
 [[https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf]]
 
 * Купить
-[[https://www.aliexpress.com/item/1m-4m-5m-SK6812-similar-ws2812b-RGBW-4-in-1-30-60-144-leds-pixles-m/32664925043.html][Best Price 1m 2m 5m Addressable SK6812 RGBW led strip WWA Waterproof 30/60/144 leds/pixles/m 5V similar WS2812B]]
+- [[https://www.aliexpress.com/item/1m-4m-5m-SK6812-similar-ws2812b-RGBW-4-in-1-30-60-144-leds-pixles-m/32664925043.html][Best Price 1m 2m 5m Addressable SK6812 RGBW led strip WWA Waterproof 30/60/144 leds/pixles/m 5V similar WS2812B]]
+- [[https://www.aliexpress.com/item/1m-4m-5m-sk6812-similar-ws2812b-led-strip-rgbcw-rgbww-black-white-pcb-individually-addressable-ic/32690464392.html][1m/4m/5m sk6812(similar ws2812b)led strip,rgbcw rgbww white pcb individually addressable ic ip30/ip65/ip67 dc 5v]]
