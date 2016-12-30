@@ -1,0 +1,6 @@
+* Видео
+- [[https://www.youtube.com/watch?v=TxBHMpAWDSY][Arduino DMX 512 Tester and Controller]]
+
+* Софт
+- [[https://github.com/daniel3514/Arduino-DMX-512-Tester-Controller/wiki/Firmware-v0.6-ENG][Arduino-DMX-512-Tester-Controller]]
+- [[http://www.deskontrol.net/blog/libreria-arduino-cuatro-universos-dmx/][rduino library v0.3 four DMX universes]]
